@@ -1,0 +1,317 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #438d78;
+}
+
+/* HEADER */
+header {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    z-index: 10;
+}
+
+.logo {
+    width: 78px;
+    height: 82px;
+    object-fit: cover;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    background-color: #086044;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 13px 21px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #0c7958;
+}
+
+/* MAIN BACKGROUND */
+main {
+    position: relative;
+    min-height: 680px;
+    height: 100vh;
+    overflow: hidden;
+
+    background-color: #438d78;
+
+    background-image: repeating-linear-gradient(
+        0deg,
+        transparent 0px,
+        transparent 49px,
+        rgba(5, 77, 59, 0.12) 51px,
+        transparent 53px
+    );
+}
+
+/* WHITE PAPER */
+.paper {
+    position: absolute;
+    top: 14%;
+    left: 3.5%;
+    width: 52%;
+    height: 73%;
+
+    background-color: #fbfcfb;
+
+    transform: rotate(-2.8deg);
+
+    clip-path: polygon(
+        0 4%, 3% 4%, 3% 0, 97% 0,
+        98% 3%, 100% 4%, 100% 88%,
+        96% 89%, 92% 88%, 88% 91%,
+        83% 89%, 78% 92%, 72% 90%,
+        66% 93%, 60% 90%, 53% 94%,
+        47% 91%, 40% 94%, 33% 91%,
+        26% 94%, 19% 91%, 12% 94%,
+        6% 91%, 0 93%
+    );
+
+    box-shadow: 0 8px 22px rgba(0,0,0,0.13);
+}
+
+/* PAPER HOLES */
+.holes {
+    position: absolute;
+    top: 23px;
+    left: 7%;
+    right: 7%;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.holes span {
+    width: 29px;
+    height: 31px;
+    background-color: #39836e;
+}
+
+/* TEXT */
+.text {
+    position: absolute;
+    top: 38%;
+    left: 4%;
+    right: 3%;
+
+    color: #06442f;
+    text-align: center;
+
+    font-size: clamp(16px, 1.72vw, 22px);
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.text p {
+    margin-bottom: 5px;
+}
+
+/* PICTURES */
+.pictures {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+/* STONE STATUE */
+.stone {
+    position: absolute;
+    top: 4%;
+    left: 59%;
+    width: 20%;
+    height: 39%;
+
+    object-fit: cover;
+    mix-blend-mode: multiply;
+}
+
+/* PURPLE STATUE */
+.purple {
+    position: absolute;
+    top: 12%;
+    right: 4%;
+    width: 17%;
+    height: 31%;
+
+    object-fit: cover;
+    mix-blend-mode: screen;
+    opacity: 0.9;
+}
+
+/* ORANGE TAPE */
+.orange-tape {
+    position: absolute;
+    top: 39%;
+    left: 51.5%;
+
+    width: 15%;
+    height: 10%;
+
+    background-color: #ef8d28;
+    transform: rotate(-12deg);
+}
+
+/* MONUMENT PHOTO */
+.monument {
+    position: absolute;
+    top: 43%;
+    right: 6%;
+
+    width: 38%;
+    height: 49%;
+
+    object-fit: cover;
+    transform: rotate(3deg);
+
+    clip-path: polygon(
+        0 4%, 100% 0, 98% 96%,
+        90% 99%, 78% 96%, 65% 100%,
+        51% 96%, 38% 99%, 24% 96%,
+        10% 100%, 0 94%
+    );
+}
+
+/* WHITE SCRIBBLE */
+.scribble {
+    position: absolute;
+    top: 39%;
+    right: 7%;
+
+    color: white;
+    font-family: cursive;
+    font-size: 45px;
+    font-weight: bold;
+
+    transform: rotate(5deg);
+}
+
+/* FLOWER */
+.flower {
+    position: absolute;
+    left: 47.5%;
+    bottom: 5%;
+
+    width: 12%;
+    height: 21%;
+
+    object-fit: cover;
+    border-radius: 45%;
+}
+
+/* RED DECORATION */
+.red-decoration {
+    position: absolute;
+    left: -17px;
+    bottom: 3%;
+
+    width: 230px;
+    height: 165px;
+
+    border: 10px solid #f16b5e;
+    border-radius: 48%;
+    transform: rotate(-17deg);
+}
+
+.red-decoration::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    border: 8px solid #f16b5e;
+    border-radius: 45%;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 18px 25px;
+
+    color: white;
+    background-color: #07533d;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 760px) {
+
+    main {
+        height: auto;
+        min-height: 1050px;
+    }
+
+    header {
+        align-items: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .paper {
+        top: 115px;
+        left: 5%;
+        width: 90%;
+        height: 490px;
+    }
+
+    .text {
+        font-size: 17px;
+    }
+
+    .pictures {
+        top: 520px;
+        height: 480px;
+    }
+
+    .stone {
+        left: 45%;
+        width: 28%;
+    }
+
+    .purple {
+        width: 25%;
+    }
+
+    .monument {
+        top: 30%;
+        right: 8%;
+        width: 72%;
+        height: 65%;
+    }
+
+    .flower {
+        left: 12%;
+        width: 23%;
+    }
+}
